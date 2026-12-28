@@ -2,6 +2,8 @@
 
 A concept website for made-up wedding photographers, by [Oderinde Stephen](https://oderindestephen.com). Couples miss most of their own wedding, so this studio sends two photographers: one stays with the couple, the other finds everything else.
 
+[Live site](https://meanwhile-red.vercel.app) · [Case study and walkthrough](https://meanwhile-red.vercel.app/case-study/)
+
 ![A laughing couple under a flower arch, with a camera opening showing a guest in tears](docs/couple.jpg)
 
 ## What to try
